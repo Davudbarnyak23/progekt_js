@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Images</title>
+</head>
+<body>
+    <h1>Debug Information</h1>
+    {% for info in debug_info %}
+    <div style="border: 1px solid #ccc; padding: 10px; margin: 10px;">
+        <h3>{{ info.car }}</h3>
+        <p><strong>Filename:</strong> {{ info.image_filename }}</p>
+        <p><strong>Generated URL:</strong> {{ info.generated_url }}</p>
+        <p><strong>File exists:</strong> 
+        </p>
+        <p><strong>Absolute path:</strong> {{ info.absolute_path }}</p>
+        
+        {% if info.file_exists %}
+            <img src="{{ info.generated_url }}" style="max-width: 200px; border: 2px solid green;">
+            <p style="color: green;">✅ Image should load correctly</p>
+        {% else %}
+            <p style="color: red;">❌ File not found!</p>
+        {% endif %}
+    </div>
+    {% endfor %}
+</body>
+</html>

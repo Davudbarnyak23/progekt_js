@@ -1,0 +1,135 @@
+/* --- model-car --- */
+.model-car-name {
+    background-color: #f0f0f0;
+    border: 3px solid black;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.model-car-info {
+    background-color: #7888e6;
+    padding: 20px;
+    margin-left: 20px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.model-car {
+    border: 2px solid #ccc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.model-car img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.model-car-info h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.model-car-description,
+.model-car-price {
+    font-size: 18px;
+    margin: 10px 0;
+    color: white;
+    font-weight: bold;
+}
+
+.rent-button,
+.buy-button {
+    margin-right: 8px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.buy-button {
+    background-color: green;
+    color: white;
+}
+
+.buy-button:hover {
+    background-color: darkgreen;
+}
+
+.rent-button {
+    background-color: blue;
+    color: white;
+}
+
+.rent-button:hover {
+    background-color: darkblue;
+}
+
+body {
+    background-color: rgb(44, 116, 60);
+    font-family: Arial, sans-serif;
+}
+
+.model-car {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+}
+
+.model-car-text {
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 0, 0);
+    display: inline-block;
+    inline-size: 60%;
+    text-align: center;
+    font-size: 18px;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.button-css {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.model-car-name h2{
+    color: black;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .model-car-name {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .model-car-info {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    
+    .model-car img {
+        max-width: 100%;
+    }
+}
